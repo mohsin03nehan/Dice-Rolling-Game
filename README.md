@@ -1,2 +1,25 @@
-# Dice-Rolling-Game
-A Python-based dice rolling game that simulates two dice using random number generation. Features repeatable rolls, result display and automatic total calculation for an interactive console experience.
+# 🎲 Dice Rolling Game
+
+A simple console-based dice rolling game built with Python.
+
+### Features
+
+* Roll two dice randomly
+* Display individual dice results
+* Calculate the total
+* Roll again or exit
+
+### Technologies
+
+* Python
+* `random` module
+
+### Run
+
+```bash
+python dice_rolling_game.py
+```
+
+### Author
+
+**Muhammad Mohsin Nehan**
